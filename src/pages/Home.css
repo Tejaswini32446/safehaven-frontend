@@ -1,0 +1,403 @@
+.home-page {
+  min-height: calc(100vh - 160px);
+}
+
+/* Hero Section */
+.hero-section {
+  background: #d8bde8;
+  color: #333;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.hero-stats {
+  margin-top: 40px;
+}
+
+.hero-content h1 {
+  font-size: 56px;
+  margin: 0 0 20px 0;
+  color: #4a148c;
+}
+
+.hero-content h2 {
+  font-size: 28px;
+  font-weight: 400;
+  margin: 0 0 25px 0;
+  color: #6a1b9a;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin: 0 0 35px 0;
+  color: #333;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 15px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #6a1b9a;
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #6a1b9a;
+  border: 2px solid #6a1b9a;
+}
+
+.btn-secondary:hover {
+  background: #6a1b9a;
+  color: white;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  text-align: center;
+  background: white;
+  padding: 25px 40px;
+  border-radius: 15px;
+  min-width: 180px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.stat-number {
+  display: block;
+  font-size: 42px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.stat-text {
+  font-size: 16px;
+  color: #000000;
+  font-weight: 500;
+}
+
+/* Features Section */
+.features-section {
+  padding: 80px 40px;
+  background: #f8f9fa;
+}
+
+.features-section h2 {
+  text-align: center;
+  font-size: 36px;
+  margin: 0 0 50px 0;
+  color: #333;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.feature-card h3 {
+  font-size: 22px;
+  margin: 0 0 15px 0;
+  color: #333;
+}
+
+.feature-card p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* User Roles Section */
+.user-roles-section {
+  padding: 80px 40px;
+  background: white;
+}
+
+.user-roles-section h2 {
+  text-align: center;
+  font-size: 36px;
+  margin: 0 0 50px 0;
+  color: #333;
+}
+
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.role-card {
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid #ddd;
+}
+
+.role-card:hover {
+  transform: translateY(-5px);
+  border-color: #667eea;
+}
+
+.role-card.survivor {
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-color: #a5d6a7;
+}
+
+.role-card.counsellor {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  border-color: #90caf9;
+}
+
+.role-card.legal {
+  background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+  border-color: #ffcc80;
+}
+
+.role-card.admin {
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+  border-color: #ce93d8;
+}
+
+.role-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.role-card h3 {
+  font-size: 22px;
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.role-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 25px 0;
+  text-align: left;
+}
+
+.role-card li {
+  padding: 8px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.role-card li::before {
+  content: "✓ ";
+  color: #28a745;
+}
+
+.role-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.role-card.survivor .role-btn {
+  background: #2e7d32;
+  color: white;
+}
+
+.role-card.counsellor .role-btn {
+  background: #1565c0;
+  color: white;
+}
+
+.role-card.legal .role-btn {
+  background: #e65100;
+  color: white;
+}
+
+.role-card.admin .role-btn {
+  background: #7b1fa2;
+  color: white;
+}
+
+.role-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Emergency Section */
+.emergency-section {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  color: white;
+  padding: 60px 40px;
+}
+
+.emergency-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.emergency-content h2 {
+  font-size: 32px;
+  margin: 0 0 15px 0;
+}
+
+.emergency-content p {
+  font-size: 18px;
+  margin: 0 0 40px 0;
+  opacity: 0.95;
+}
+
+.emergency-numbers {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.emergency-number {
+  text-align: center;
+}
+
+.emergency-number .number {
+  display: block;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.emergency-number .service {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* About Section */
+.about-section {
+  padding: 80px 40px;
+  background: #f8f9fa;
+}
+
+.about-section h2 {
+  text-align: center;
+  font-size: 36px;
+  margin: 0 0 30px 0;
+  color: #333;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin: 0 0 20px 0;
+}
+
+.mission-values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.value {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.value h4 {
+  font-size: 18px;
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.value p {
+  font-size: 14px;
+  margin: 0;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content h2 {
+    font-size: 22px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-stats {
+    gap: 30px;
+  }
+
+  .features-section,
+  .user-roles-section,
+  .about-section {
+    padding: 50px 20px;
+  }
+
+  .emergency-numbers {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
